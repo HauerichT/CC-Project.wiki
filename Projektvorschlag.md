@@ -127,11 +127,11 @@ Die drei Deployment-Modelle werden anhand der folgenden Metriken analysiert:
 - Deployment in Public, Private und Hybrid Cloud.
 - Integration der spezifischen Cloud-Dienste.
 
-### **Meilenstein 4: Vergleich und Analyse (13. Jan 2025, 18:00 -  20. Jan 2025, 18:00) **
+### Meilenstein 4: Vergleich und Analyse (13. Jan 2025, 18:00 -  20. Jan 2025, 18:00)
 - Durchführung von Tests und Erhebung der Metriken.  
 - Analyse der Ergebnisse und Ableitung von Empfehlungen.  
 
-### **Meilenstein 5: Dokumentation und Abgabe (20. Jan 2025, 18:00 -  7. Feb 2025, 18:00) **
+### **Meilenstein 5: Dokumentation und Abgabe (20. Jan 2025, 18:00 -  7. Feb 2025, 18:00)**
 - Erstellung des Projektberichts mit umfassender Analyse.  
 - Aufbereitung eines Screencast-Videos zur Demonstration aller Cloud-Deployments.  
 - Abgabe aller Artefakte bis **7. Februar 2025, 18:00 Uhr**.  
