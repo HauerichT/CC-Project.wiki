@@ -116,18 +116,18 @@ Die drei Deployment-Modelle werden anhand der folgenden Metriken analysiert:
 - Erstellung von Diagrammen und Festlegung der Architektur.  
 - Beschaffung und Konfiguration der Infrastruktur (Azure-Konto, Raspberry Pi).  
 
-### **Meilenstein 2: Entwicklung der Webapp (16. Dez 2024, 10:15 -  30. Dez 2024, 18:00) **
+### **Meilenstein 2: Entwicklung der Webapp (16. Dez 2024, 10:15 -  30. Dez 2024, 18:00)**
 
 - Implementierung von Frontend, Backend und Datenbank.  
 - Testen der Anwendung in einer lokalen Umgebung mit Docker Compose.  
 
-### **Meilenstein 3: Deployment der Cloud-Modelle (30. Dez 2024, 18:00 -  13. Jan 2025, 18:00) **
+### **Meilenstein 3: Deployment der Cloud-Modelle (30. Dez 2024, 18:00 -  13. Jan 2025, 18:00)**
 
 - Konfiguration der Cloud-Anwendungen (Azure, Raspberry Pi usw.).
 - Deployment in Public, Private und Hybrid Cloud.
 - Integration der spezifischen Cloud-Dienste.
 
-### Meilenstein 4: Vergleich und Analyse (13. Jan 2025, 18:00 -  20. Jan 2025, 18:00)
+### **Meilenstein 4: Vergleich und Analyse (13. Jan 2025, 18:00 -  20. Jan 2025, 18:00)**
 - Durchführung von Tests und Erhebung der Metriken.  
 - Analyse der Ergebnisse und Ableitung von Empfehlungen.  
 
