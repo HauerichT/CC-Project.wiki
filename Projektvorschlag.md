@@ -98,6 +98,30 @@ Die Hybrid-Cloud-Infrastruktur kombiniert die Stärken beider Welten:
 
 ---
 
+## **Begründung der Wahl der Technologien**
+
+Die Entscheidung für die Auswahl spezifischer Technologien wie **Microsoft Azure**, **Raspberry Pi**, **Docker** und **Nextcloud** basiert auf mehreren Faktoren, die sowohl den Anforderungen des Projekts als auch den technologischen Aspekten von Cloud Computing entsprechen. Jede Technologie wurde mit dem Ziel gewählt, nicht nur aktuelle Cloud-Architekturen und ihre Anwendungsmöglichkeiten zu veranschaulichen, sondern auch eine praxisnahe und realistische Lösung für das Problem des File Storages zu bieten.
+
+### **1. Microsoft Azure (Public Cloud)**
+
+Microsoft Azure wurde als Plattform für die **Public Cloud** gewählt, weil es eine der führenden Cloud-Plattformen weltweit ist und eine breite Palette an modernen, skalierbaren und sicheren Diensten bietet. Azure stellt speziell für die Anforderungen des Projekts leistungsstarke Tools zur Verfügung, wie **Azure Blob Storage** für die Dateiablage, **Azure App Service** für das Hosting der Webapp und **Azure Database for MySQL** für die relationale Datenbank. Azure bietet auch hohe Verfügbarkeit, Sicherheit, Skalierbarkeit und Monitoring-Tools, die für die Analyse der Anwendung und die Durchführung von Lasttests von entscheidender Bedeutung sind.
+
+Die Wahl von **Azure** ist also sinnvoll, da sie nicht nur ein robustes und sicheres Cloud-Umfeld bietet, sondern auch ideal für die Analyse und den Vergleich der Public Cloud in Verbindung mit den anderen Deployment-Modellen ist.
+
+### **2. Raspberry Pi (Private Cloud)**
+
+Die Entscheidung, den **Raspberry Pi** für das Private-Cloud-Modell zu verwenden, ist aus mehreren Gründen pragmatisch und lehrreich. Ein Raspberry Pi ist eine kostengünstige Lösung, um eine Private Cloud-Infrastruktur zu realisieren. Im Vergleich zu traditionellen Servern oder Virtual Machines ist die Hardware kostengünstig und leicht zugänglich. Außerdem wollte ich mir schon länger einen Raspberry Pi zulegen. Raspberry Pi ermöglicht es, die Anwendung lokal zu betreiben, wodurch ein tiefgehendes Verständnis für die Konfiguration und das Management einer Private Cloud gewonnen wird. Durch die Integration von **Nextcloud** auf dem Raspberry Pi lässt sich eine funktionale, private Speicherlösung umsetzen, die ähnlich wie kommerzielle Cloud-Dienste funktioniert, jedoch die Kontrolle und Flexibilität über die Daten lokal behält.
+
+Durch den Einsatz eines **Raspberry Pi** als Private Cloud-Infrastruktur können die Vorteile einer **dedizierten Infrastruktur** auf kleiner Skala getestet werden. Dies ermöglicht einen direkten Vergleich mit der Public Cloud hinsichtlich Performance, Kosten und Sicherheitsfragen.
+
+### **3. Docker und Docker Compose (Containerisierung)**
+
+Die Wahl von **Docker** und **Docker Compose** zur Containerisierung der Webanwendung basiert auf den Vorteilen, die die Containerisierung bietet. Container bieten eine konsistente Umgebung für die Anwendung, unabhängig davon, ob diese in der Public Cloud, auf dem Raspberry Pi oder lokal betrieben wird. Container ermöglichen zudem eine einfache Skalierung der Anwendung und die schnelle Bereitstellung zusätzlicher Instanzen, falls erforderlich. Docker abstrahiert die zugrunde liegende Infrastruktur, was zu einer höheren Unabhängigkeit von spezifischen Cloud-Providern führt. Dies erleichtert die Implementierung und den Betrieb über verschiedene Cloud-Umgebungen hinweg.
+
+**Docker Compose** ermöglicht es, mehrere Docker-Container für verschiedene Komponenten (Frontend, Backend, Datenbank, Nextcloud) gleichzeitig zu verwalten und lokal zu testen, was die Entwicklungs- und Testphasen deutlich beschleunigt.
+
+---
+
 ## **Vergleich und Analyse**
 
 Die drei Deployment-Modelle werden anhand der folgenden Metriken analysiert:  
@@ -113,17 +137,19 @@ Die drei Deployment-Modelle werden anhand der folgenden Metriken analysiert:
 ### **Meilenstein 1: Konzeption und Planung (2. Dez 2024, 10:15 - 16. Dez 2024, 08:45)**
 - Ideenfindung basierend auf behandelten Themen.
 - Definition des Funktionsumfangs der Webapp.  
-- Erstellung von Diagrammen und Festlegung der Architektur.  
+- Festlegung der Webapp Softwarearchitektur.
+- Definition und Struktur der Cloud-Deployment-Modelle.
 - Beschaffung und Konfiguration der Infrastruktur (Azure-Konto, Raspberry Pi).  
 
 ### **Meilenstein 2: Entwicklung der Webapp (16. Dez 2024, 10:15 -  30. Dez 2024, 18:00)**
 
-- Implementierung von Frontend, Backend und Datenbank.  
+- Initialisierung von Frontend, Backend und Datenbank in lokalen Umgebung.
+- Implementierung der Webapp mit allen CRUD-Operationen.
 - Testen der Anwendung in einer lokalen Umgebung mit Docker Compose.  
 
 ### **Meilenstein 3: Deployment der Cloud-Modelle (30. Dez 2024, 18:00 -  13. Jan 2025, 18:00)**
 
-- Konfiguration der Cloud-Anwendungen (Azure, Raspberry Pi usw.).
+- Konfiguration der Cloud-Anwendungen (Azure als Public-Cloud, Raspberry Pi als Private-Cloud).
 - Deployment in Public, Private und Hybrid Cloud.
 - Integration der spezifischen Cloud-Dienste.
 
