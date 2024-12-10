@@ -1,28 +1,31 @@
-# **Entwicklung und Vergleich einer FileStorage-Webapp unter verschiedenen Cloud-Deployment-Modellen**
+# Entwicklung und Vergleich einer FileStorage-Webapp unter verschiedenen Cloud-Deployment-Modellen
 
 ---
 
-## **Projektbeschreibung**
+## Projektbeschreibung
 Im Rahmen des Wahlmoduls Cloud Computing des 5. Semesters im Studiengang Bachelor Informatik an der Hochschule Bielefeld wird in dieser Projektarbeit eine praxisnahe Anwendung der im Modul vermittelten Konzepte und Technologien umgesetzt. Ziel dieses Projekts ist die Entwicklung einer File Storage Webapp, die Benutzer in die Lage versetzt, Dateien hochzuladen, herunterzuladen, zu verwalten und sicher zu speichern.
 
-Besonderer Fokus liegt dabei auf der Implementierung und dem Vergleich von drei verschiedenen Cloud Deployment-Modellen:
+Besonderer Fokus liegt dabei auf der Implementierung und dem Vergleich von drei verschiedenen Cloud-Deployment-Modellen:
 1. Public Cloud: Nutzung einer kommerziellen Plattform (Microsoft Azure).
 2. Private Cloud: Deployment auf einer dedizierten Hardware-Infrastruktur (Raspberry Pi).
 3. Hybrid Cloud: Kombination der Public- und Private-Cloud-Ansätze für eine verteilte Infrastruktur.
 
 
-### **Hintergrund und Motivation**
+### Hintergrund und Motivation
 
 Cloud Computing ist ein fundamentaler Bestandteil moderner IT-Infrastrukturen und bietet Unternehmen und Entwicklern gleichermaßen zahlreiche Vorteile. Es ermöglicht die dynamische Bereitstellung von Ressourcen, hohe Skalierbarkeit und Flexibilität bei gleichzeitig optimierter Ressourcennutzung. Die Vielfalt an **Bereitstellungsmodellen** – Public, Private und Hybrid Cloud – erlaubt es, die spezifischen Anforderungen von Unternehmen oder Anwendungen zielgerichtet zu adressieren.  
 
 In diesem Projekt wird die praktische Anwendung dieser Konzepte durch die Entwicklung und den Vergleich einer **FileStorage-Webapp** umgesetzt. Diese Webapp wird so konzipiert, dass sie unter den drei wichtigsten Cloud-Deployment-Modellen bereitgestellt werden kann. Dadurch wird der Einfluss der Cloud-Architektur auf Aspekte wie Kosten, Leistung, Performanz, Sicherheit und Skalierbarkeit untersucht.  
 
 
-### **Projektziel**
+### Projektziel
 
-Das Hauptziel dieses Projekts besteht darin, eine moderne **FileStorage-Webapp** zu entwickeln, die es Benutzern erlaubt, Dateien sicher hochzuladen, herunterzuladen und zu verwalten. Neben der Implementierung der Anwendung liegt der Fokus auf der Bereitstellung der Webapp in drei verschiedenen Cloud-Umgebungen – Public, Private und Hybrid Cloud. Dabei werden innovative Cloud-Technologien wie **Docker**, **Azure**, **Nextcloud** eingesetzt, um eine praxisnahe und technologische Vertiefung zu gewährleisten.  
+Das Hauptziel dieses Projekts besteht darin, eine moderne **FileStorage-Webapp** zu entwickeln, die es Benutzern erlaubt, Dateien sicher hochzuladen, herunterzuladen und zu verwalten. Neben der Implementierung der Anwendung liegt der Fokus primär auf der Bereitstellung der Webapp in drei verschiedenen Cloud-Umgebungen – Public, Private und Hybrid Cloud. Dabei werden innovative Cloud-Technologien wie **Docker**, **Azure**, **Nextcloud** eingesetzt, um eine praxisnahe und technologische Vertiefung zu gewährleisten.  
 
-Die Ergebnisse sollen zeigen, wie die Wahl des Deployment-Modells die Leistungsfähigkeit und Effizienz einer Anwendung beeinflusst.  
+Die Ergebnisse sollen zeigen, wie die Wahl des Cloud-Deployment-Modells die Leistungsfähigkeit und Effizienz einer Anwendung beeinflusst.  
+
+### Warum FileStorage-Webapp?
+Eine **FileStorage-Webapp** ist besonders geeignet, um die verschiedenen Aspekte des **Cloud Computing** praktisch zu untersuchen. Sie ermöglicht das Speichern, Verwalten und Teilen von Dateien, was in der digitalen Welt sowohl für Unternehmen als auch für Privatpersonen von großer Bedeutung ist. Durch die Nutzung von **Public Cloud (Azure)**, **Private Cloud (Raspberry Pi mit Nextcloud)** und **Hybrid Cloud** können wichtige Themen wie **Skalierbarkeit**, **Sicherheit**, **Kosten** und **Verfügbarkeit** direkt verglichen und analysiert werden. Die Webapp bietet außerdem die Möglichkeit, Echtzeit-Datenmanagement und Synchronisation zu implementieren. Sie ist einfach zu entwickeln und bietet einen praktischen Einstieg in die Arbeit mit modernen Cloud-Technologien, während sie gleichzeitig eine breite Anwendbarkeit in der realen Welt hat.
 
 ---
 
@@ -30,16 +33,14 @@ Die Ergebnisse sollen zeigen, wie die Wahl des Deployment-Modells die Leistungsf
 
 Das Projekt verbindet mehrere zentrale Themen aus dem Bereich Cloud Computing und ermöglicht eine tiefgehende Auseinandersetzung mit den folgenden Aspekten:  
 
-**Bereitstellungsmodelle (Deployment Models):**  
-Die Unterscheidung und praktische Umsetzung der drei wesentlichen Modelle (Public, Private und Hybrid Cloud) steht im Mittelpunkt des Projekts. Insbesondere wird die Hybrid Cloud als Kombination der Vorteile beider Welten evaluiert.  
-
+**Bereitstellungsmodelle (Cloud-Deployment-Modelle):**  
+Die Unterscheidung und praktische Umsetzung der drei wesentlichen Cloud-Deployment-Modelle (Public, Private und Hybrid Cloud) steht im Mittelpunkt des Projekts. Insbesondere wird die Hybrid Cloud als Kombination der Vorteile beider Welten evaluiert.  
 
 **Containerisierung und Orchestrierung:**  
 Die Anwendung wird vollständig containerisiert, um die Portabilität und Skalierbarkeit zu maximieren. Dabei wird **Docker** eingesetzt, unterstützt durch **Docker Compose** für die lokale Entwicklung und Tests.  
 
 **Cloud Service Providers:**  
 Für das Public-Cloud-Deployment wird **Microsoft Azure** verwendet. Dies erlaubt eine detaillierte Betrachtung moderner Cloud-Dienste wie **Azure App Service**, **Azure Blob Storage** und **Azure Database for MySQL**.  
-
 
 **Cloud Security:**  
 Die Sicherheit der Anwendung wird sowohl in der Public als auch in der Private Cloud betrachtet. Verschlüsselung, Zugriffskontrolle und Datenintegrität sind zentrale Evaluationskriterien.  
@@ -48,7 +49,7 @@ Die Sicherheit der Anwendung wird sowohl in der Public als auch in der Private C
 
 ## **Technologische Umsetzung**
 
-Die Webapp wird mit einem modernen Technologie-Stack umgesetzt, um sowohl die Anforderungen der Anwendung als auch der Cloud-Modelle zu erfüllen.  
+Die Webapp wird mit einem modernen Technologie-Stack umgesetzt, um sowohl die Anforderungen der Anwendung als auch der Cloud-Deployment-Modelle zu erfüllen.  
 
 ### **Technologie-Stack**
 
@@ -59,7 +60,7 @@ Die Webapp wird mit einem modernen Technologie-Stack umgesetzt, um sowohl die An
 - **Datenbank:**  
   **MySQL** dient als relationale Datenbank, die alle Metadaten zu hochgeladenen Dateien speichert. Die Datenbank wird in Docker-Containern betrieben, was Flexibilität und Portabilität gewährleistet.  
 - **File Storage:**  
-  Je nach Deployment-Modell wird der Speicherort der Dateien variiert:  
+  Je nach Cloud-Deployment-Modell wird der Speicherort der Dateien variiert:  
   - **Public Cloud:** Azure Blob Storage.  
   - **Private Cloud:** Nextcloud auf einem Raspberry Pi.  
   - **Hybrid Cloud:** Kombination aus Azure und Nextcloud.  
@@ -106,7 +107,7 @@ Die Entscheidung für die Auswahl spezifischer Technologien wie **Microsoft Azur
 
 Microsoft Azure wurde als Plattform für die **Public Cloud** gewählt, weil es eine der führenden Cloud-Plattformen weltweit ist und eine breite Palette an modernen, skalierbaren und sicheren Diensten bietet. Azure stellt speziell für die Anforderungen des Projekts leistungsstarke Tools zur Verfügung, wie **Azure Blob Storage** für die Dateiablage, **Azure App Service** für das Hosting der Webapp und **Azure Database for MySQL** für die relationale Datenbank. Azure bietet auch hohe Verfügbarkeit, Sicherheit, Skalierbarkeit und Monitoring-Tools, die für die Analyse der Anwendung und die Durchführung von Lasttests von entscheidender Bedeutung sind.
 
-Die Wahl von **Azure** ist also sinnvoll, da sie nicht nur ein robustes und sicheres Cloud-Umfeld bietet, sondern auch ideal für die Analyse und den Vergleich der Public Cloud in Verbindung mit den anderen Deployment-Modellen ist.
+Die Wahl von **Azure** ist also sinnvoll, da sie nicht nur ein robustes und sicheres Cloud-Umfeld bietet, sondern auch ideal für die Analyse und den Vergleich der Public Cloud in Verbindung mit den anderen Cloud-Deployment-Modellen ist.
 
 ### **2. Raspberry Pi (Private Cloud)**
 
@@ -124,7 +125,7 @@ Die Wahl von **Docker** und **Docker Compose** zur Containerisierung der Webanwe
 
 ## **Vergleich und Analyse**
 
-Die drei Deployment-Modelle werden anhand der folgenden Metriken analysiert:  
+Die drei Cloud-Deployment-Modelle werden anhand der folgenden Metriken analysiert:  
 1. **Kosten:** Vergleich der laufenden Kosten zwischen Azure und der Raspberry-Pi-Infrastruktur.  
 2. **Performance:** Messung von Antwortzeiten, Ladezeiten und Dateiübertragungsgeschwindigkeiten.  
 3. **Sicherheit:** Bewertung von Zugriffskontrollen, Datenverschlüsselung und Integrität.  
@@ -147,7 +148,7 @@ Die drei Deployment-Modelle werden anhand der folgenden Metriken analysiert:
 - Implementierung der Webapp mit allen CRUD-Operationen.
 - Testen der Anwendung in einer lokalen Umgebung mit Docker Compose.  
 
-### **Meilenstein 3: Deployment der Cloud-Modelle (30. Dez 2024, 18:00 -  13. Jan 2025, 18:00)**
+### **Meilenstein 3: Deployment der Cloud-Deployment-Modelle (30. Dez 2024, 18:00 -  13. Jan 2025, 18:00)**
 
 - Konfiguration der Cloud-Anwendungen (Azure als Public-Cloud, Raspberry Pi als Private-Cloud).
 - Deployment in Public, Private und Hybrid Cloud.
