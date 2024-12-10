@@ -24,9 +24,6 @@ Das Hauptziel dieses Projekts besteht darin, eine moderne **FileStorage-Webapp**
 
 Die Ergebnisse sollen zeigen, wie die Wahl des Cloud-Deployment-Modells die Leistungsfähigkeit und Effizienz einer Anwendung beeinflusst.  
 
-### Warum FileStorage-Webapp?
-Eine **FileStorage-Webapp** ist besonders geeignet, um die verschiedenen Aspekte des **Cloud Computing** praktisch zu untersuchen. Sie ermöglicht das Speichern, Verwalten und Teilen von Dateien, was in der digitalen Welt sowohl für Unternehmen als auch für Privatpersonen von großer Bedeutung ist. Durch die Nutzung von **Public Cloud (Azure)**, **Private Cloud (Raspberry Pi mit Nextcloud)** und **Hybrid Cloud** können wichtige Themen wie **Skalierbarkeit**, **Sicherheit**, **Kosten** und **Verfügbarkeit** direkt verglichen und analysiert werden. Die Webapp bietet außerdem die Möglichkeit, Echtzeit-Datenmanagement und Synchronisation zu implementieren. Sie ist einfach zu entwickeln und bietet einen praktischen Einstieg in die Arbeit mit modernen Cloud-Technologien, während sie gleichzeitig eine breite Anwendbarkeit in der realen Welt hat.
-
 ---
 
 ## **Relevanz zu Cloud-Computing-Themen**
@@ -47,11 +44,24 @@ Die Sicherheit der Anwendung wird sowohl in der Public als auch in der Private C
 
 ---
 
-## **Technologische Umsetzung**
+## Umsetzung FileStorage-Webapp
+
+### Warum FileStorage-Webapp?
+Eine **FileStorage-Webapp** ist besonders geeignet, um die verschiedenen Aspekte des **Cloud Computing** praktisch zu untersuchen. Sie ermöglicht das Speichern, Verwalten und Teilen von Dateien, was in der digitalen Welt sowohl für Unternehmen als auch für Privatpersonen von großer Bedeutung ist. Durch die Nutzung von **Public Cloud (Azure)**, **Private Cloud (Raspberry Pi mit Nextcloud)** und **Hybrid Cloud** können wichtige Themen wie **Skalierbarkeit**, **Sicherheit**, **Kosten** und **Verfügbarkeit** direkt verglichen und analysiert werden. Die Webapp bietet außerdem die Möglichkeit, Echtzeit-Datenmanagement und Synchronisation zu implementieren. Sie ist einfach zu entwickeln und bietet einen praktischen Einstieg in die Arbeit mit modernen Cloud-Technologien, während sie gleichzeitig eine breite Anwendbarkeit in der realen Welt hat.
 
 Die Webapp wird mit einem modernen Technologie-Stack umgesetzt, um sowohl die Anforderungen der Anwendung als auch der Cloud-Deployment-Modelle zu erfüllen.  
 
-### **Technologie-Stack**
+### Funktionalitäten
+- Authentifizierung: Nutzer können sich registrieren und anmelden, um ihre Dateien sicher zu verwalten.
+- Datei-Upload: Nutzer können Dateien von Dateien vom Computer hochladen.
+- Dateiliste: Alle hochgeladenen Dateien werden in einer übersichtlichen Liste angezeigt, inklusive Name, Größe und Datum des Uploads.
+- Datei-Download: Nutzer können einzelne oder mehrere Dateien herunterladen.
+- Benachrichtigungen: Erfolgreiche Uploads und Downloads werden visuell angezeigt.
+- Cloud-Sharing: Nutzer können Dateien teilen (z.B. mittels Link).
+- CRUD-Operationen: Es ermöglicht das Erstellen, Abrufen, Aktualisieren und Löschen von Dateien in der Datenbank.
+- Dateiverwaltung: Es verwaltet die Interaktion mit dem jeweiligen Speichersystem (Azure Blob Storage für die Public Cloud, Nextcloud für die Private Cloud und deren Kombination für die Hybrid Cloud).
+
+### Technologie-Stack
 
 - **Frontend:**  
   Das Frontend wird in **React** mit MaterialUI als component library entwickelt und soll eine benutzerfreundliche Oberfläche für Dateioperationen bieten.  
@@ -74,7 +84,7 @@ Die gesamte Anwendung wird mit **Docker** containerisiert. Für die lokale Entwi
 
 ---
 
-## **Deployment-Strategien**
+## **Cloud-Deployment-Technologien**
 
 ### **Public Cloud Deployment (Microsoft Azure)**
 
