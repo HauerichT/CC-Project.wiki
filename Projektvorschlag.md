@@ -36,14 +36,19 @@ Zusätzlich bietet eine solche Webapp eine ausgezeichnete Grundlage für den Ver
 
 ## Technologie-Stack
 **Frontend:** 
+
 Das Frontend wird in **React** mit MaterialUI als component library entwickelt und soll eine benutzerfreundliche Oberfläche für Dateioperationen bieten.  
 
+
 **Backend:** 
+
 Das Backend wird mit **Node.js** und dem **Express-Framework** umgesetzt, um eine RESTful API für die Kommunikation mit dem Frontend und der Datenbank bereitzustellen.  
+
 
 **Datenbank:** 
 
 **MySQL** dient als relationale Datenbank, die alle Metadaten zu hochgeladenen Dateien speichert.
+
 
 **File Storage:**  
 
@@ -53,15 +58,20 @@ Je nach Cloud-Deployment-Modell wird der Speicherort der Dateien variiert:
 
 
 **Containerisierung:**
+
 Die gesamte Anwendung wird mit **Docker** containerisiert um die Portabilität zwischen den Cloud-Umgebungen zu gewährleisten. Für die lokale Entwicklung und Tests kommt **Docker Compose** zum Einsatz.
 
+
 **Public Cloud Deployment:**
+
 In der **Public Cloud** wird die Webapp vollständig auf **Microsoft Azure** bereitgestellt. Dabei werden folgende Dienste genutzt:
 - **Azure App Service**: Hosting für Frontend und Backend.  
 - **Azure Database for MySQL**: Datenbank für Metadaten.  
 - **Azure Blob Storage**: Speicherung der Dateien.    
 
+
 **Private Cloud Deployment als On-Premise (Raspberry Pi mit Nextcloud):**
+
 Die Anwendung wird auf einem **Raspberry Pi** welcher als Private Cloud fungiert betrieben. Die Infrastruktur umfasst:  
 - **Docker-Container** für Frontend, Backend und Datenbank.  
 - **Nextcloud** und Nextcloud-API für Dateioperationen und Speicherverwaltung.  
