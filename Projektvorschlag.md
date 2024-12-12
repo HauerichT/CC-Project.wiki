@@ -52,13 +52,13 @@ Zusätzlich bietet eine solche Webapp eine ausgezeichnete Grundlage für den Ver
 - **Containerisierung:**
   Die gesamte Anwendung wird mit **Docker** containerisiert um die Portabilität zwischen den Cloud-Umgebungen zu gewährleisten. Für die lokale Entwicklung und Tests kommt **Docker Compose** zum Einsatz.
 
-- **Public Cloud Deployment**
+- **Public Cloud Deployment:**
   In der **Public Cloud** wird die Webapp vollständig auf **Microsoft Azure** bereitgestellt. Dabei werden folgende Dienste genutzt:
   - **Azure App Service**: Hosting für Frontend und Backend.  
   - **Azure Database for MySQL**: Datenbank für Metadaten.  
   - **Azure Blob Storage**: Speicherung der Dateien.    
 
-- **Private Cloud Deployment als On-Premise (Raspberry Pi mit Nextcloud)**
+- **Private Cloud Deployment als On-Premise (Raspberry Pi mit Nextcloud):**
   Die Anwendung wird auf einem **Raspberry Pi** welcher als Private Cloud fungiert betrieben. Die Infrastruktur umfasst:  
   - **Docker-Container** für Frontend, Backend und Datenbank.  
   - **Nextcloud** und Nextcloud-API für Dateioperationen und Speicherverwaltung.  
