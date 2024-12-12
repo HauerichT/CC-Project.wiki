@@ -90,7 +90,7 @@ Die Wahl der Technologien für dieses Projekt wurde auf Grundlage ihrer Eignung 
 
 ## Projektplanung
 
-![Diagramm Projektplanung](https://drive.google.com/open?id=16gHnhiWRtDBsUD8TwBD4gguUvrdsaF4P&usp=drive_fs)
+![Diagramm Projektplanung](https://drive.google.com/file/d/16gHnhiWRtDBsUD8TwBD4gguUvrdsaF4P/view?usp=sharing)
 
 ### **Meilenstein 1: Konzeption und Planung (2. Dez 2024, 10:15 - 16. Dez 2024, 08:45)**
 ...
