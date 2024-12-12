@@ -36,11 +36,9 @@ Zusätzlich bietet eine solche Webapp eine ausgezeichnete Grundlage für den Ver
 
 ## Technologie-Stack
 **Frontend:** 
-
 Das Frontend wird in **React** mit MaterialUI als component library entwickelt und soll eine benutzerfreundliche Oberfläche für Dateioperationen bieten.  
 
 **Backend:** 
-
 Das Backend wird mit **Node.js** und dem **Express-Framework** umgesetzt, um eine RESTful API für die Kommunikation mit dem Frontend und der Datenbank bereitzustellen.  
 
 **Datenbank:** 
