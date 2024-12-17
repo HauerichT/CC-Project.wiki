@@ -2,6 +2,6 @@ Im Rahmen des Wahlmoduls Cloud Computing im 5. Semester des Bachelorstudiengangs
 
 Durch die Kombination von praktischer Implementierung und wissenschaftlicher Analyse leistet diese Projektarbeit einen wichtigen Beitrag zur Vertiefung der im Modul vermittelten Inhalte und fördert gleichzeitig die Fähigkeit, komplexe Probleme im Bereich Cloud Computing eigenständig zu lösen.
 
-Name des Studierenden: Timo Haverich
-Matrikelnummer: 1320563
+Name des Studierenden: Timo Haverich<br>
+Matrikelnummer: 1320563<br>
 Modul: Cloud Computing, Brunsmann, WiSe 24/25
