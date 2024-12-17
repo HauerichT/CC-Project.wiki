@@ -172,7 +172,7 @@ Alle Projektmaterialien, einschließlich der Codebasis und der Testergebnisse, w
   - Durchführung von Tests zur Messung der Latenz und Verfügbarkeit in beiden Cloud-Umgebungen.  
   - Analyse der Ergebnisse und Ableitung von Empfehlungen für die Wahl der richtigen Cloud-Infrastruktur.
 
-** Meilenstein 5: Abschluss und Dokumentation (20.01.2025 - 07.02.2025)**
+**Meilenstein 5: Abschluss und Dokumentation (20.01.2025 - 07.02.2025)**
   - Erstellung des Projektberichts mit umfassender Analyse der Testergebnisse und Bewertung der Cloud-Infrastrukturen.  
   - Abgabe aller Projektmaterialien bis zum 7. Februar 2025.
 
